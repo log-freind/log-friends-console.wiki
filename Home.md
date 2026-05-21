@@ -14,7 +14,7 @@ log-friends-sdk
   -> Console scheduler / Log Catalog
 ```
 
-Kafka and Protobuf transport are not part of the current ingest path.
+The current ingest path receives HTTP JSON batches and stores them through the Console.
 
 ## Start Here
 

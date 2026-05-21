@@ -3,7 +3,7 @@
 ## Docker
 
 ```bash
-cd /Users/choeseonghyeon/Desktop/log-friends
+cd path/to/log-friends
 docker compose -f docker-compose.infra.yml up -d
 docker compose -f docker-compose.platform.yml up -d --build
 ```
@@ -17,7 +17,7 @@ http://localhost:8082
 ## Local
 
 ```bash
-cd /Users/choeseonghyeon/Desktop/log-friends/log-friends-console
+cd path/to/log-friends/log-friends-console
 ./gradlew bootRun
 ```
 
